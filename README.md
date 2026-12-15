@@ -1,7 +1,10 @@
 # Vantage: Immersive Cinema
 
+**Live demo: https://immersive-cinema-y1se.vercel.app/**
+
 Movie ticket booking with a 3D auditorium: pick seats from above, fly into any of
-them, look around, and compare views before booking.
+them, look around, and compare views before booking. The demo uses sample films
+and venues, simulated payment, and saves bookings in your own browser only.
 
 ## Quickest way to see it
 
